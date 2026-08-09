@@ -1,90 +1,88 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>화곡 셔츠룸 서비스 | 프리미엄 공간의 모든 것</title>
-    <meta name="description" content="화곡 셔츠룸의 다양한 서비스와 합리적인 가격을 한눈에 확인하세요. 깔끔한 시스템과 프리미엄 케어, 010-6279-0862로 문의주세요.">
-    <meta name="keywords" content="화곡 셔츠룸, 셔츠룸서비스, 화곡동셔츠룸, 셔츠룸가격, 프리미엄셔츠룸, 셔츠룸추천">
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-mono-chrome">
-    <link rel="canonical" href="https://dangsan-shirts-note.mapo-room-guide.xyz/services.html">
-    <meta property="og:title" content="화곡 셔츠룸 서비스 | 프리미엄 공간의 모든 것">
-    <meta property="og:description" content="화곡 셔츠룸의 다양한 서비스와 합리적인 가격을 한눈에 확인하세요. 깔끔한 시스템과 프리미엄 케어, 010-6279-0862로 문의주세요.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://dangsan-shirts-note.mapo-room-guide.xyz/services.html">
-    <meta property="og:image" content="https://dydrkrtks7-cmd.github.io/img/og-service.jpg">
-    <style>
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; font-size: 16px; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1d1d1f; line-height: 1.6; }
-        a { color: #0071e3; text-decoration: none; transition: opacity 0.2s; }
-        a:hover { opacity: 0.7; }
-        img { max-width: 100%; height: auto; display: block; }
-        ul { list-style: none; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-        nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid #e5e5e5; z-index: 1000; }
-        .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 60px; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-        .nav-logo { font-size: 1.25rem; font-weight: 700; color: #1d1d1f; letter-spacing: -0.02em; }
-        .nav-logo span { color: #0071e3; }
-        .nav-links { display: flex; gap: 28px; align-items: center; }
-        .nav-links a { font-size: 0.9rem; font-weight: 500; color: #1d1d1f; padding: 6px 0; border-bottom: 2px solid transparent; transition: border-color 0.2s; }
-        .nav-links a:hover { border-bottom-color: #0071e3; opacity: 1; }
-        .nav-cta { background: #0071e3; color: #fff !important; padding: 8px 20px !important; border-radius: 24px; font-weight: 600; border-bottom: none !important; }
-        .nav-cta:hover { background: #0060c0; }
-        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
-        .hamburger span { width: 24px; height: 2px; background: #1d1d1f; transition: all 0.3s; }
-        @media (max-width: 768px) {
-            .hamburger { display: flex; }
-            .nav-links { display: none; position: absolute; top: 60px; left: 0; right: 0; background: rgba(255,255,255,0.98); flex-direction: column; padding: 20px 24px; gap: 16px; border-bottom: 1px solid #e5e5e5; }
-            .nav-links.active { display: flex; }
-            .nav-links a { width: 100%; text-align: center; padding: 10px 0; }
-            .nav-cta { margin-top: 8px; }
-        }
-        section { padding: 80px 0; }
-        .section-title { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 16px; text-align: center; }
-        .section-subtitle { font-size: 1.1rem; color: #6e6e73; text-align: center; max-width: 600px; margin: 0 auto 48px; }
-        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-        .card { background: #fff; border-radius: 20px; padding: 32px 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); transition: transform 0.2s, box-shadow 0.2s; }
-        .card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
-        .card-icon { font-size: 2.4rem; margin-bottom: 16px; }
-        .card h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 12px; }
-        .card p { color: #6e6e73; font-size: 0.95rem; }
-        .price-table { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.04); margin: 0 auto; max-width: 800px; }
-        .price-table table { width: 100%; border-collapse: collapse; }
-        .price-table th { background: #f5f5f7; padding: 18px 20px; text-align: left; font-weight: 600; font-size: 0.95rem; color: #1d1d1f; }
-        .price-table td { padding: 16px 20px; border-bottom: 1px solid #e5e5e5; font-size: 0.95rem; }
-        .price-table tr:last-child td { border-bottom: none; }
-        .price-highlight { background: #f0f7ff; }
-        .price-highlight td { font-weight: 600; color: #0071e3; }
-        .compare-section { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 800px; margin: 0 auto; }
-        .compare-card { background: #fff; border-radius: 20px; padding: 32px 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); text-align: center; }
-        .compare-card h3 { font-size: 1.5rem; margin-bottom: 12px; }
-        .compare-card .price { font-size: 2.2rem; font-weight: 700; color: #1d1d1f; margin: 16px 0; }
-        .compare-card .price span { font-size: 1rem; font-weight: 400; color: #6e6e73; }
-        .compare-card ul { text-align: left; margin: 20px 0; }
-        .compare-card ul li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.95rem; color: #6e6e73; }
-        .compare-card ul li::before { content: "✓ "; color: #0071e3; font-weight: 600; }
-        .compare-card.recommended { border: 2px solid #0071e3; position: relative; }
-        .compare-card.recommended::after { content: "추천"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #0071e3; color: #fff; padding: 4px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
-        .faq-grid { max-width: 800px; margin: 0 auto; }
-        .faq-item { border-bottom: 1px solid #e5e5e5; padding: 20px 0; }
-        .faq-item h4 { font-size: 1.1rem; font-weight: 600; margin-bottom: 8px; cursor: pointer; }
-        .faq-item p { color: #6e6e73; font-size: 0.95rem; }
-        .cta-section { background: #1d1d1f; color: #fff; text-align: center; padding: 60px 20px; border-radius: 20px; margin: 40px 0; }
-        .cta-section h2 { font-size: 2rem; margin-bottom: 16px; }
-        .cta-section p { font-size: 1.1rem; color: #a1a1a6; margin-bottom: 32px; }
-        .cta-button { display: inline-block; background: #0071e3; color: #fff; padding: 16px 40px; border-radius: 32px; font-size: 1.1rem; font-weight: 600; transition: background 0.2s; }
-        .cta-button:hover { background: #0060c0; opacity: 1; }
-        .tel-link { color: #0071e3; font-weight: 600; }
-        @media (max-width: 768px) {
-            .grid-3 { grid-template-columns: 1fr; }
-            .compare-section { grid-template-columns: 1fr; }
-            .section-title { font-size: 1.8rem; }
-            section { padding: 48px 0; }
-        }
-    </style>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>화곡 셔츠룸 서비스 | 프리미엄 공간의 모든 것</title>
+ <meta name="description" content="화곡 셔츠룸의 다양한 서비스와 합리적인 가격을 한눈에 확인하세요.">
+ <meta name="keywords" content="화곡 셔츠룸, 셔츠룸서비스, 화곡동셔츠룸, 셔츠룸가격, 프리미엄셔츠룸, 셔츠룸추천">
+ <link rel="canonical" href="https://dangsan-shirts-note.mapo-room-guide.xyz/services.html">
+ <meta property="og:title" content="화곡 셔츠룸 서비스 | 프리미엄 공간의 모든 것">
+ <meta property="og:description" content="화곡 셔츠룸의 다양한 서비스와 합리적인 가격을 한눈에 확인하세요.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://dangsan-shirts-note.mapo-room-guide.xyz/services.html">
+ <meta property="og:image" content="https://dydrkrtks7-cmd.github.io/img/og-service.jpg">
+ <style>
+ *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ html { scroll-behavior: smooth; font-size: 16px; }
+ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1d1d1f; line-height: 1.6; }
+ a { color: #0071e3; text-decoration: none; transition: opacity 0.2s; }
+ a:hover { opacity: 0.7; }
+ img { max-width: 100%; height: auto; display: block; }
+ ul { list-style: none; }
+ .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+ nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid #e5e5e5; z-index: 1000; }
+ .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 60px; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+ .nav-logo { font-size: 1.25rem; font-weight: 700; color: #1d1d1f; letter-spacing: -0.02em; }
+ .nav-logo span { color: #0071e3; }
+ .nav-links { display: flex; gap: 28px; align-items: center; }
+ .nav-links a { font-size: 0.9rem; font-weight: 500; color: #1d1d1f; padding: 6px 0; border-bottom: 2px solid transparent; transition: border-color 0.2s; }
+ .nav-links a:hover { border-bottom-color: #0071e3; opacity: 1; }
+ .nav-cta { background: #0071e3; color: #fff !important; padding: 8px 20px !important; border-radius: 24px; font-weight: 600; border-bottom: none !important; }
+ .nav-cta:hover { background: #0060c0; }
+ .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+ .hamburger span { width: 24px; height: 2px; background: #1d1d1f; transition: all 0.3s; }
+ @media (max-width: 768px) {
+ .hamburger { display: flex; }
+ .nav-links { display: none; position: absolute; top: 60px; left: 0; right: 0; background: rgba(255,255,255,0.98); flex-direction: column; padding: 20px 24px; gap: 16px; border-bottom: 1px solid #e5e5e5; }
+ .nav-links.active { display: flex; }
+ .nav-links a { width: 100%; text-align: center; padding: 10px 0; }
+ .nav-cta { margin-top: 8px; }
+ }
+ section { padding: 80px 0; }
+ .section-title { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 16px; text-align: center; }
+ .section-subtitle { font-size: 1.1rem; color: #6e6e73; text-align: center; max-width: 600px; margin: 0 auto 48px; }
+ .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+ .card { background: #fff; border-radius: 20px; padding: 32px 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); transition: transform 0.2s, box-shadow 0.2s; }
+ .card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.08); }
+ .card-icon { font-size: 2.4rem; margin-bottom: 16px; }
+ .card h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 12px; }
+ .card p { color: #6e6e73; font-size: 0.95rem; }
+ .price-table { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 24px rgba(0,0,0,0.04); margin: 0 auto; max-width: 800px; }
+ .price-table table { width: 100%; border-collapse: collapse; }
+ .price-table th { background: #f5f5f7; padding: 18px 20px; text-align: left; font-weight: 600; font-size: 0.95rem; color: #1d1d1f; }
+ .price-table td { padding: 16px 20px; border-bottom: 1px solid #e5e5e5; font-size: 0.95rem; }
+ .price-table tr:last-child td { border-bottom: none; }
+ .price-highlight { background: #f0f7ff; }
+ .price-highlight td { font-weight: 600; color: #0071e3; }
+ .compare-section { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 800px; margin: 0 auto; }
+ .compare-card { background: #fff; border-radius: 20px; padding: 32px 24px; box-shadow: 0 4px 24px rgba(0,0,0,0.04); text-align: center; }
+ .compare-card h3 { font-size: 1.5rem; margin-bottom: 12px; }
+ .compare-card .price { font-size: 2.2rem; font-weight: 700; color: #1d1d1f; margin: 16px 0; }
+ .compare-card .price span { font-size: 1rem; font-weight: 400; color: #6e6e73; }
+ .compare-card ul { text-align: left; margin: 20px 0; }
+ .compare-card ul li { padding: 8px 0; border-bottom: 1px solid #f0f0f0; font-size: 0.95rem; color: #6e6e73; }
+ .compare-card ul li::before { content: "✓ "; color: #0071e3; font-weight: 600; }
+ .compare-card.recommended { border: 2px solid #0071e3; position: relative; }
+ .compare-card.recommended::after { content: "추천"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: #0071e3; color: #fff; padding: 4px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+ .faq-grid { max-width: 800px; margin: 0 auto; }
+ .faq-item { border-bottom: 1px solid #e5e5e5; padding: 20px 0; }
+ .faq-item h4 { font-size: 1.1rem; font-weight: 600; margin-bottom: 8px; cursor: pointer; }
+ .faq-item p { color: #6e6e73; font-size: 0.95rem; }
+ .cta-section { background: #1d1d1f; color: #fff; text-align: center; padding: 60px 20px; border-radius: 20px; margin: 40px 0; }
+ .cta-section h2 { font-size: 2rem; margin-bottom: 16px; }
+ .cta-section p { font-size: 1.1rem; color: #a1a1a6; margin-bottom: 32px; }
+ .cta-button { display: inline-block; background: #0071e3; color: #fff; padding: 16px 40px; border-radius: 32px; font-size: 1.1rem; font-weight: 600; transition: background 0.2s; }
+ .cta-button:hover { background: #0060c0; opacity: 1; }
+ .tel-link { color: #0071e3; font-weight: 600; }
+ @media (max-width: 768px) {
+ .grid-3 { grid-template-columns: 1fr; }
+ .compare-section { grid-template-columns: 1fr; }
+ .section-title { font-size: 1.8rem; }
+ section { padding: 48px 0; }
+ }
+ </style>
+ <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
@@ -158,7 +156,7 @@
 <section class="cta-section">
 <h2 class="section-title">문의 및 예약</h2>
 <p>서비스 구성에 대해 궁금한 점은 아래 연락처로 문의할 수 있다.</p>
-<a class="tel-link cta-button" href="tel:010-6279-0862">010-6279-0862</a>
+
 </section>
 </main>
 
