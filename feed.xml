@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<rss version="2.0" xmlns:atom="http://dangsan-shirts-note.mapo-room-guide.xyz/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-  <title><![CDATA[셔츠룸]]></title>
-  <link>https://dangsan-shirts-note.mapo-room-guide.xyz/bp-t1-hwagog-sh</link>
-  <description><![CDATA[셔츠룸 - 화곡 셔츠룸 관련 최신 소식 및 가이드]]></description>
-  <language>ko</language>
-  <pubDate>Wed, 10 Jun 2026 20:15:43 GMT</pubDate>
-  <lastBuildDate>Wed, 10 Jun 2026 20:15:43 GMT</lastBuildDate>
-  <atom:link href="https://dangsan-shirts-note.mapo-room-guide.xyz/bp-t1-hwagog-sh/feed.xml" rel="self" type="application/rss+xml" />
+  <title><![CDATA[당산 당산 셔츠룸 가격 정보]]></title>
+  <link>https://dangsan-shirts-note.mapo-room-guide.xyz</link>
+  <description><![CDATA[당산 셔츠룸 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+  <language>ko-KR</language>
+  <pubDate>Thu, 30 Jul 2026 11:22:00 GMT</pubDate>
+  <lastBuildDate>Thu, 30 Jul 2026 11:22:00 GMT</lastBuildDate>
+  <atom:link href="https://dangsan-shirts-note.mapo-room-guide.xyz/feed.xml" rel="self" type="application/rss+xml" />
   
     <item>
-      <title><![CDATA[찬바람의 시즌]]></title>
-      <link>https://dangsan-shirts-note.mapo-room-guide.xyz/posts/qa-001-cj8kv4.html</link>
-      <guid isPermaLink="true">https://dangsan-shirts-note.mapo-room-guide.xyz/posts/qa-001-cj8kv4.html</guid>
-      <description><![CDATA[어느덧 옷깃을 여미게 만드는 찬바람이 불어오는 계절이 돌아왔습니다. 기온이 뚝 떨어지면서 몸도 마음도 움츠러들기 쉬운 시기이지만, 서울의 밤은 오히려 더욱 활기차게 빛나고 있습니다. 일상의 스트레스를 날려버리고 따뜻한 공간에서 편안한 시간을 보내고 싶어 하는 분들이 많아지면서, 감각적인 공간을 찾는 발길이 이어지고 있습니다.]]></description>
-      <pubDate>Wed, 10 Jun 2026 00:00:00 GMT</pubDate>
+      <title><![CDATA[당산 당산 셔츠룸 가격 정보 - 공식 홈페이지 오픈 안내]]></title>
+      <link>https://dangsan-shirts-note.mapo-room-guide.xyz/</link>
+      <guid isPermaLink="true">https://dangsan-shirts-note.mapo-room-guide.xyz/</guid>
+      <description><![CDATA[당산 셔츠룸 관련 최신 뉴스, 서비스 안내, 리얼 후기 정보를 신속하게 전달하는 공식 RSS 피드입니다.]]></description>
+      <pubDate>Thu, 30 Jul 2026 11:22:00 GMT</pubDate>
     </item>
 </channel>
 </rss>
